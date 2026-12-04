@@ -12,7 +12,7 @@
 
 | 🌐 Live application | 🎬 Demo video (≈ 2 min 50 s) | 💻 Source code | 📚 Documentation |
 |---|---|---|---|
-| **[quantumvault-ai.onrender.com](https://quantumvault-ai.onrender.com/)** | _YouTube link to be added after upload_ | [github.com/JyothiSrinivasan/quantumvault-ai](https://github.com/JyothiSrinivasan/quantumvault-ai) | [Deployment guide](docs/deployment/render.md) · [Kiro usage evidence](docs/kiro/kiro-usage-evidence.md) · [Submission checklist](docs/SUBMISSION_CHECKLIST.md) |
+| **[quantumvault-ai.onrender.com](https://quantumvault-ai.onrender.com/)** | **[youtu.be/abPO1LsYkbQ](https://youtu.be/abPO1LsYkbQ)** | [github.com/JyothiSrinivasan/quantumvault-ai](https://github.com/JyothiSrinivasan/quantumvault-ai) | [Deployment guide](docs/deployment/render.md) · [Kiro usage evidence](docs/kiro/kiro-usage-evidence.md) · [Submission checklist](docs/SUBMISSION_CHECKLIST.md) |
 
 </div>
 

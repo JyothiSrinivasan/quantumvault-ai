@@ -1,6 +1,11 @@
 # Submission readiness checklist (Kiroween 2026, Frankenstein)
 
-Status as of Step 38, documentation only. Tick items only when the evidence exists.
+Status as of Step 38, documentation only, updated at final submission (Step 45). Tick items only when the evidence exists.
+
+**Published links (checked Step 45):**
+- Live application: https://quantumvault-ai.onrender.com/ (`/healthz` returned `{"status":"ok"}`)
+- Demo video: https://youtu.be/abPO1LsYkbQ (YouTube reports the title "QuantumVault AI: Post-Quantum Security & Migration Copilot | Kiroween 2026", channel Jyothi Srinivasan)
+- Source code: https://github.com/JyothiSrinivasan/quantumvault-ai
 
 ## A. Evidence to confirm before publishing
 
@@ -13,7 +18,7 @@ Status as of Step 38, documentation only. Tick items only when the evidence exis
 | Docker approval pathway (MIGRATION_VERIFIED) | **Observed during automated Docker demo recording (Step 39B):** verification SUCCESS; X25519MLKEM768 over TLS 1.3; certificate verified; HTTP 200; rollback NOT_REQUIRED; audit `12788a9e-0b24-4fa9-96bc-97f525583d67`; report SHA-256 matched (19 references resolved, 0 unresolved). Authentication classical (RSA). Also verified locally in Step 31A | Done. The rollback pathway has not been manually re-verified in Docker |
 | Docker rollback pathway | Not manually verified | Optional |
 | Artwork origin | **Documented (Step 38A).** AI-generated with OpenAI ChatGPT image generation for this project; owner's concepts; no stock, film or game assets | Done; governed by the generation-service terms, not MIT |
-| Narration voice in the public demo video | System speech synthesis (e.g. Microsoft David) | **Confirm the voice provider's terms** allow public redistribution in the video |
+| Narration voice in the public demo video | Microsoft David Desktop (Sample C processing). Microsoft Support stated it cannot provide formal licensing approval | **Unconfirmed, not approved.** Owner decision: published with this voice at the owner's risk. Recorded in `docs/ATTRIBUTION.md` |
 | MIT licence and copyright holder | **Approved by the owner (Step 41A).** `LICENSE` is the standard MIT text, "Copyright (c) 2026 Jyothi Srinivasan". It covers the original source code only; dependencies, the AI-generated artwork and any narration keep their own terms | Done |
 | Ollama model used locally | **Confirmed by the owner: `llama3:latest`.** `.env.example` keeps `qwen2.5:3b` | Done |
 
@@ -37,21 +42,21 @@ Status as of Step 38, documentation only. Tick items only when the evidence exis
 ## C. Remaining submission tasks
 
 1. Confirm the evidence in section A and record it in `tasks.md`.
-2. Confirm the narration voice's redistribution terms for the video, and the MIT copyright holder (the artwork attribution is documented).
-3. Clean up the repository (section B), then run the pre-commit checks (section D).
-4. Commit and push to GitHub, with owner approval.
-5. Deploy the Render Blueprint, set `PUBLIC_ORIGIN`, redeploy and verify (`docs/deployment/render.md`).
-6. Replace the two "pending publication" cells in the README with the live URL and the video URL.
-7. Record the demo video (about 2 min 50 s), including:
+2. Narration voice: **unconfirmed** (see section A); owner decision recorded. MIT copyright holder: done.
+3. Clean up the repository (section B), then run the pre-commit checks (section D). Done before the first push (Step 41A.1).
+4. Commit and push to GitHub, with owner approval. Done; the final documentation commit is pending the owner's push.
+5. Deploy the Render Blueprint, set `PUBLIC_ORIGIN`, redeploy and verify (`docs/deployment/render.md`). Done (commit `ef06e41`, owner-verified in Step 44).
+6. Replace the two "pending publication" cells in the README with the live URL and the video URL. **Done (Step 45).**
+7. Record the demo video (about 2 min 50 s). **Done:** 170 s, 1080p 30 fps, narrated with burned-in captions, published at https://youtu.be/abPO1LsYkbQ. The Kiro section is a static summary of recorded Kiro usage, not IDE footage. Planned content:
    - classical versus hybrid TLS;
    - the untrusted-CA rejection as a successful defence, with no application data to harvest;
    - the distinction between TLS rejection and LLM availability;
    - the guarded agents;
    - human approval and verified migration;
    - reports and integrity checks;
-   - Kiro development footage;
+   - Kiro development (shown as a static summary slide, not footage);
    - an honest statement of public deterministic analysis versus local live Ollama.
-8. Write the Devpost text using only claims from the README.
+8. Write the Devpost text using only claims from the README. Drafted outside the repository; the owner submits it on Devpost.
 
 ## D. Pre-commit checks (PowerShell, run manually)
 

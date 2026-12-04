@@ -1617,6 +1617,11 @@ Homepage frozen (Step 32 accepted). Delivered in three groups; each is owner-ver
       - human-approved migration verified (9/9 criteria); workflow integrity 8/8;
       - report SHA-256 verified, 21 audit references resolved and 0 unresolved; HTML preview OK.
     - Application, UI, deployment configuration and security controls are frozen. No redeploy was triggered.
+  - **Step 45 (demo video published; final submission documentation).** _Status: video published by the owner; documentation updated, not yet committed. No application, configuration or deployment change._
+    - **Demo video:** https://youtu.be/abPO1LsYkbQ. YouTube reports the title "QuantumVault AI: Post-Quantum Security & Migration Copilot | Kiroween 2026" on the owner's channel. All three public URLs were checked on publication day: the video (YouTube oEmbed), the live app (`/healthz` returned `{"status":"ok"}`) and the GitHub repository.
+    - **Final cut (FINAL-E, produced in `../quantumvault-ai-demo/`):** the FINAL-D edit with its footage, 30 burned-in captions, transitions, closing title (live URL and GitHub) and Sample C narration unchanged. Only the Kiro scene changed: the placeholder slate was replaced by a static summary of recorded Kiro usage (from `docs/kiro/kiro-usage-evidence.md`), labelled "Not an IDE screen recording". 170.000 s, H.264 1920×1080, 30 fps. No ambience or sound effects were added.
+    - **Narration rights:** Microsoft David Desktop. **Unconfirmed, not approved.** Microsoft Support stated it cannot provide formal licensing approval. The owner chose to publish with this voice. This supersedes the Step 39D rule that no David audio would go into a publication file. A caption-only version was produced and rejected by the owner.
+    - **Documentation:** README video link, `docs/SUBMISSION_CHECKLIST.md`, `docs/ATTRIBUTION.md` and this entry.
   - **Step 41A.1 (approved release corrections).** _Status: ignore-file and documentation changes only; no application, security or runtime change; nothing deleted, staged or committed; no tests re-run (documentation-only)._
     - **`.gitignore`:** added rules for SQLite journal/WAL/SHM, coverage output, editor settings, backups and temporary files. It also now excludes by exact path:
       - 18 backend and 2 frontend live-run outputs;

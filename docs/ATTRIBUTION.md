@@ -76,7 +76,7 @@ Each is provided as AVIF and WebP in two sizes.
 
 - **Background atmosphere:** generated procedurally in the browser with the Web Audio API. No recorded music or sound files are bundled.
 - **Narration:** spoken by the visitor's operating-system or browser speech synthesis (Web Speech API). On Windows this is, for example, Microsoft David. No voice recordings are bundled (`frontend/public/assets/narration/` contains only a README).
-- **Open item:** whether the selected system voice may be used in a **publicly distributed recording** (the demo video) depends on the voice provider's terms. **Confirm this before publishing the video.**
+- **Demo video** ([youtu.be/abPO1LsYkbQ](https://youtu.be/abPO1LsYkbQ)): narrated with Microsoft David Desktop (Windows text-to-speech), recorded from the owner's Windows machine; no other music, ambience or sound effects. **Redistribution rights for this voice are unconfirmed, not approved:** Microsoft Support stated it cannot provide formal licensing approval. The owner published the video at their own decision. The video is not part of this repository, and the MIT licence does not cover its narration.
 
 ## Standards and names
 
