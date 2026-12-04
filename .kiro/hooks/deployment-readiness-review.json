@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Deployment and submission readiness review",
+      "trigger": "PostFileSave",
+      "description": "After the agent saves deployment configuration or submission documents, ask for a read-only readiness and claim-integrity check. Review only; never edits files or deploys.",
+      "matcher": "(Dockerfile|\\.dockerignore|render\\.yaml|backend[\\\\/]requirements\\.txt|\\.env\\.example|frontend[\\\\/]vite\\.config\\.js|backend[\\\\/]app[\\\\/]public_app\\.py|README\\.md|LICENSE|docs[\\\\/](deployment|submission)[\\\\/].*)$",
+      "action": {
+        "type": "agent",
+        "prompt": "[QuantumVault hook: deployment-readiness-review] A deployment or submission file was just saved. Before finishing, check ONLY your change against powers/quantumvault-security-engineering/skills/deployment-readiness-review/SKILL.md and .kiro/steering/submission-integrity.md: no secrets or real env values, OpenSSL >= 3.5 path, ephemeral data disclosed, no live cloud LLM claim, ₹0 free tier, claims match tasks.md evidence. Do not edit files, run commands or deploy because of this hook. If already reviewed for this file in this turn, reply 'deployment review: already done'. Report findings in one short block in your final answer."
+      }
+    }
+  ]
+}

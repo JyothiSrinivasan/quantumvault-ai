@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "assets": {
+    "hero-backdrop": {
+      "avif": [
+        {
+          "w": 1280,
+          "file": "hero-backdrop-1280.avif"
+        },
+        {
+          "w": 2560,
+          "file": "hero-backdrop-2560.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 1280,
+          "file": "hero-backdrop-1280.webp"
+        },
+        {
+          "w": 2560,
+          "file": "hero-backdrop-2560.webp"
+        }
+      ]
+    },
+    "hero-poster": {
+      "avif": [
+        {
+          "w": 1280,
+          "file": "hero-poster-1280.avif"
+        },
+        {
+          "w": 2560,
+          "file": "hero-poster-2560.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 1280,
+          "file": "hero-poster-1280.webp"
+        },
+        {
+          "w": 2560,
+          "file": "hero-poster-2560.webp"
+        }
+      ]
+    },
+    "module-crypto-lab": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-crypto-lab-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-crypto-lab-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-crypto-lab-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-crypto-lab-1200.webp"
+        }
+      ]
+    },
+    "module-benchmarks": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-benchmarks-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-benchmarks-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-benchmarks-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-benchmarks-1200.webp"
+        }
+      ]
+    },
+    "module-tls-lab": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-tls-lab-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-tls-lab-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-tls-lab-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-tls-lab-1200.webp"
+        }
+      ]
+    },
+    "module-agents": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-agents-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-agents-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-agents-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-agents-1200.webp"
+        }
+      ]
+    },
+    "module-hndl": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-hndl-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-hndl-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-hndl-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-hndl-1200.webp"
+        }
+      ]
+    },
+    "module-network": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-network-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-network-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-network-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-network-1200.webp"
+        }
+      ]
+    },
+    "module-security-lab": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-security-lab-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-security-lab-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-security-lab-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-security-lab-1200.webp"
+        }
+      ]
+    },
+    "module-monitor": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-monitor-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-monitor-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-monitor-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-monitor-1200.webp"
+        }
+      ]
+    },
+    "module-migration": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-migration-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-migration-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-migration-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-migration-1200.webp"
+        }
+      ]
+    },
+    "module-reports": {
+      "avif": [
+        {
+          "w": 600,
+          "file": "module-reports-600.avif"
+        },
+        {
+          "w": 1200,
+          "file": "module-reports-1200.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 600,
+          "file": "module-reports-600.webp"
+        },
+        {
+          "w": 1200,
+          "file": "module-reports-1200.webp"
+        }
+      ]
+    },
+    "section-agents": {
+      "avif": [
+        {
+          "w": 1200,
+          "file": "section-agents-1200.avif"
+        },
+        {
+          "w": 2400,
+          "file": "section-agents-2400.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 1200,
+          "file": "section-agents-1200.webp"
+        },
+        {
+          "w": 2400,
+          "file": "section-agents-2400.webp"
+        }
+      ]
+    },
+    "section-journey": {
+      "avif": [
+        {
+          "w": 1200,
+          "file": "section-journey-1200.avif"
+        },
+        {
+          "w": 2400,
+          "file": "section-journey-2400.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 1200,
+          "file": "section-journey-1200.webp"
+        },
+        {
+          "w": 2400,
+          "file": "section-journey-2400.webp"
+        }
+      ]
+    }
+  }
+}

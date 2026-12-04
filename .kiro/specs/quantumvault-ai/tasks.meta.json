@@ -1,0 +1,602 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write `scripts/check_environment.py` — environment verification script": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797458966
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797467700
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797646448
+      }
+    ],
+    "1.2 Create the full backend folder structure as specified in the design": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459120
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797649992
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799602298
+      }
+    ],
+    "1.3 Write `backend/app/database.py` — SQLite async engine and all 8 tables": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459206
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799605521
+      }
+    ],
+    "1.4 Write `backend/app/services/audit_service.py` — Audit_Service class (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459310
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799608660
+      }
+    ],
+    "1.5 Write `backend/app/main.py` — FastAPI application entry point": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459384
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799611934
+      }
+    ],
+    "1.6 Write `backend/app/config.py` — Pydantic BaseSettings configuration": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459423
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799615086
+      }
+    ],
+    "1.7 Create `backend/.env.example` and `backend/requirements.txt`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459466
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799618356
+      }
+    ],
+    "1.8 Scaffold the frontend with Vite + React + Tailwind": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459546
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795799621894
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795800371500
+      }
+    ],
+    "1.9 Create Zustand store stubs and API client skeleton": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459655
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795800374728
+      }
+    ],
+    "1.10 Create `frontend/src/demo/README.md` and `frontend/public/_redirects`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459720
+      },
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795800378187
+      }
+    ],
+    "2.1 Write and run `backend/tests/verify_mlkem768.py` — standalone ML-KEM-768 verification script": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459814
+      }
+    ],
+    "2.2 Implement `Crypto_Engine.aes_encrypt()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459873
+      }
+    ],
+    "2.3 Implement `Crypto_Engine.aes_decrypt()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459929
+      }
+    ],
+    "2.4 Implement `Crypto_Engine.demonstrate_nonce_reuse()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797459981
+      }
+    ],
+    "2.5 Implement `Crypto_Engine.x25519_establish()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460030
+      }
+    ],
+    "2.6 Implement `Crypto_Engine.mlkem768_establish()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460093
+      }
+    ],
+    "2.7 Implement `Crypto_Engine.hybrid_establish()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460158
+      }
+    ],
+    "2.8 Implement `Crypto_Engine.tamper_ciphertext()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460218
+      }
+    ],
+    "2.9 Implement `Crypto_Engine` key store initialisation and generate-key helper": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460267
+      }
+    ],
+    "2.10 Wire all Pydantic request/response models in `backend/app/models/schemas.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460330
+      }
+    ],
+    "2.11 Implement `backend/app/routers/crypto.py` — all crypto endpoints": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460375
+      }
+    ],
+    "2.12 Write `backend/tests/test_crypto.py` — unit and property-based tests": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460420
+      }
+    ],
+    "3.1 Implement `Crypto_Engine.run_benchmark()` in `backend/app/services/crypto_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460469
+      }
+    ],
+    "3.2 Implement `Crypto_Engine.run_tls_demo()` — TLS 1.3 classical demo (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460520
+      }
+    ],
+    "3.3 Implement `GET /crypto/benchmark/history` and `POST /crypto/benchmark` in `backend/app/routers/crypto.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460568
+      }
+    ],
+    "3.4 Build `frontend/src/components/CryptoLab/AesPanel.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460610
+      }
+    ],
+    "3.5 Build `frontend/src/components/CryptoLab/X25519Panel.jsx` and `MlkemPanel.jsx` and `HybridPanel.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460659
+      }
+    ],
+    "3.6 Build `frontend/src/components/CryptoLab/BenchmarkPanel.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460703
+      }
+    ],
+    "3.7 Build `frontend/src/components/CryptoLab/TlsPanel.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460750
+      }
+    ],
+    "3.8 Build `frontend/src/components/NetworkVisualizer/` — basic 2D placeholder": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460796
+      }
+    ],
+    "4.1 Implement `backend/app/security/guardrails.py` — injection scan layer": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460849
+      }
+    ],
+    "4.2 Implement `backend/app/security/guardrails.py` — output filter layer": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460894
+      }
+    ],
+    "4.3 Implement `backend/app/security/tool_registry.py` — per-agent tool allowlist": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460940
+      }
+    ],
+    "4.4 Implement `backend/app/agents/base_agent.py` — abstract base class": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797460982
+      }
+    ],
+    "4.5 Implement the four agent classes in `backend/app/agents/`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461024
+      }
+    ],
+    "4.6 Implement `backend/app/services/agent_orchestrator.py` — full plan-then-act loop": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461117
+      }
+    ],
+    "4.7 Create `backend/app/agents/fallback_responses/` — pre-computed example outputs": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461183
+      }
+    ],
+    "4.8 Implement `backend/app/routers/agents.py` — all agent endpoints": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461229
+      }
+    ],
+    "4.9 Implement `backend/app/routers/audit.py` — audit log endpoints": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461296
+      }
+    ],
+    "4.10 Write `backend/tests/test_guardrails.py` — guardrail unit tests (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461352
+      }
+    ],
+    "4.11 Write `backend/tests/test_agents.py` — agent schema and orchestrator tests (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461423
+      }
+    ],
+    "4.12 Build `frontend/src/components/AgentPanel/` — agent output display": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461479
+      }
+    ],
+    "4.13 Build `frontend/src/components/SecurityMonitor/MonitorPanel.jsx` and related components (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461519
+      }
+    ],
+    "5.1 Implement `backend/app/services/workflow_engine.py` — state machine": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461563
+      }
+    ],
+    "5.2 Implement approval binding in `backend/app/services/workflow_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461615
+      }
+    ],
+    "5.3 Implement rollback configuration snapshots in `backend/app/services/workflow_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461663
+      }
+    ],
+    "5.4 Implement the VERIFY phase execution in `backend/app/services/workflow_engine.py`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461708
+      }
+    ],
+    "5.5 Implement `backend/app/routers/workflow.py` — all workflow endpoints": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461749
+      }
+    ],
+    "5.6 Build `frontend/src/components/WorkflowStepper/Stepper.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461791
+      }
+    ],
+    "5.7 Build `frontend/src/components/WorkflowStepper/ApprovalGate.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461837
+      }
+    ],
+    "5.8 Write `backend/tests/test_workflow.py` — workflow state machine tests": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461888
+      }
+    ],
+    "6.1 Implement HNDL simulation backend support (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461939
+      }
+    ],
+    "6.2 Build `frontend/src/components/QuantumGhost/HndlTimeline.jsx` — HNDL timeline visualization (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797461992
+      }
+    ],
+    "6.3 Upgrade `frontend/src/components/NetworkVisualizer/` to React Three Fiber 3D scene (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462035
+      }
+    ],
+    "6.4 Implement Quantum Ghost visual (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462080
+      }
+    ],
+    "6.5 Build `frontend/src/components/CryptoLab/TlsPanel.jsx` — complete TLS demo (P0, if not completed in M3)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462125
+      }
+    ],
+    "6.6 Implement hybrid TLS demo (P1 — only if `environment_check.md` confirms OpenSSL >= 3.5 or Docker available)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462171
+      }
+    ],
+    "6.7 Build `frontend/src/components/CryptoLab/TamperPanel.jsx` — message tampering scenario (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462210
+      }
+    ],
+    "6.8 Build nonce reuse demonstration panel (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462256
+      }
+    ],
+    "7.1 Implement `backend/app/services/report_generator.py` — Security_Report compilation": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462299
+      }
+    ],
+    "7.2 Write Jinja2 HTML report template in `backend/app/services/templates/report.html.j2`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462344
+      }
+    ],
+    "7.3 Implement `backend/app/routers/reports.py` — report endpoints": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462397
+      }
+    ],
+    "7.4 Build `frontend/src/components/Reports/ReportPanel.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462449
+      }
+    ],
+    "7.5 Build `frontend/src/components/AuditLog/AuditViewer.jsx`": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462494
+      }
+    ],
+    "7.6 Build `frontend/src/components/RiskFramework/RiskPanel.jsx` (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462604
+      }
+    ],
+    "7.7 Build `frontend/src/components/LearningCenter/LearningPanel.jsx` (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462651
+      }
+    ],
+    "7.8 Record genuine pre-computed demo data (P0 for Demonstration Mode)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462697
+      }
+    ],
+    "8.1 Write `backend/tests/test_adversarial.py` — adversarial input test suite (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462744
+      }
+    ],
+    "8.2 Implement `POST /audit/security-tests/run` endpoint (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462781
+      }
+    ],
+    "8.3 Build Frontend \"Security Testing\" tab in the Dashboard (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462828
+      }
+    ],
+    "8.4 Write Hypothesis property-based tests in `backend/tests/test_crypto.py` and `backend/tests/test_guardrails.py` (P1)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462870
+      }
+    ],
+    "8.5 Configure Cloudflare Pages deployment (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462920
+      }
+    ],
+    "8.6 Implement PDF Security Report using `reportlab` (P2 — only if time permits)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797462981
+      }
+    ],
+    "8.7 Implement Quantum Ghost cinematic intro (P2 — only if P0 and P1 are complete)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797463027
+      }
+    ],
+    "8.8 Implement certificate validation failure scenario (P2 — only if time permits)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797463070
+      }
+    ],
+    "8.9 Run final end-to-end walkthrough test (P0)": [
+      {
+        "executionId": "d880f817-389c-4714-bbc0-e18c1db6adff",
+        "chatSessionId": "sess_4e313bcc-43b1-4fce-921c-cf8abd6bd65c",
+        "timestamp": 1795797463111
+      }
+    ]
+  }
+}

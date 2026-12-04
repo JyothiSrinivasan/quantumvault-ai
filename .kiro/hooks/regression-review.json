@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Regression review after spec task",
+      "trigger": "PostTaskExec",
+      "description": "After a spec task finishes, remind the agent to perform a requirement-coverage and regression self-check and to report status honestly. Prompt only; no commands.",
+      "action": {
+        "type": "agent",
+        "prompt": "[QuantumVault hook: regression-review] A spec task just finished. In your final answer include: (1) each requirement of the task and the test that asserts it, or 'no test'; (2) confirmation that no existing test was weakened, skipped or deleted; (3) whether local mode and the frozen Step 33 experience could be affected; (4) the exact owner commands to run (from .kiro/steering/testing-standards.md). Report status as 'tests written, not run' unless the owner has run them. Do not run commands or edit files because of this hook."
+      }
+    }
+  ]
+}

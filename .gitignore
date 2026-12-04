@@ -1,0 +1,112 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Private keys
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local TLS laboratory credentials
+backend/tls_lab/*.key
+backend/tls_lab/*.csr
+backend/tls_lab/*.crt
+backend/tls_lab/*.srl
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local PKI laboratory artifacts
+backend/pki_lab/**/*.key
+backend/pki_lab/**/*.pem
+backend/pki_lab/**/*.crt
+backend/pki_lab/**/*.csr
+backend/pki_lab/**/*.srl
+
+# ── Step 41A.1: release housekeeping (files are kept locally, not published) ──
+
+# SQLite journals and write-ahead files (complements the *.db rules above)
+*.db-journal
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Coverage output
+htmlcov/
+coverage/
+.coverage.*
+
+# Local editor settings, caches, backups and temporary files
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+*~
+
+# Generated live-run outputs of the manual live-lab scripts (regenerated locally
+# by backend/test_*.py and frontend/tests/*/live-*.mjs; not needed to build or test)
+/backend/benchmark_selection_live_results.json
+/backend/crypto_auth_live_results.json
+/backend/investigation_api_result.json
+/backend/llm_evaluation_results.json
+/backend/migration_auth_failed_results.json
+/backend/migration_auth_live_results.json
+/backend/migration_single_live_results.json
+/backend/orchestrator_live_results.json
+/backend/performance_agent_live_results.json
+/backend/threat_agent_results.json
+/backend/threat_auth_live_results.json
+/backend/tls_api_matrix_results.json
+/backend/tls_authentication_live_results.json
+/backend/tls_negative_live_results.json
+/backend/workflow_discovery_results.json
+/backend/workflow_final_reports.json
+/backend/workflow_migration_results.json
+/backend/workflow_rollback_results.json
+/frontend/tests/networkVisualizer/live-matrix-results.json
+/frontend/tests/securityLab/live-step30b-results.json
+
+# Console capture containing local absolute paths
+/backend/orchestrator_test_output.txt
+
+# Stray or superseded files (the root Dockerfile is the one used for deployment)
+/backend/src/pages/MigrationPage.jsx
+/frontend/src/pages/MigrationPage.jsx.bak
+/backend/Dockerfile
+
+# Machine-specific environment report (regenerate with scripts/check_environment.py)
+/environment_check.md

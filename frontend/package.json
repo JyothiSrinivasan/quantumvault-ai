@@ -1,0 +1,41 @@
+{
+  "name": "quantumvault-ai-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "test:dashboard": "node --test \"tests/dashboard/*.test.js\"",
+    "test:labs": "node --test \"tests/labs/*.test.js\"",
+    "test:navigation": "node --test \"tests/navigation/*.test.js\"",
+    "test:experience": "node --test \"tests/experience/*.test.js\"",
+    "test:live": "node tests/networkVisualizer/live-matrix.mjs",
+    "test:live:30b": "node tests/securityLab/live-step30b.mjs",
+    "lint": "eslint src --ext js,jsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "zustand": "^4.5.5",
+    "axios": "^1.7.7",
+    "@tanstack/react-query": "^5.56.2",
+    "recharts": "^2.12.7",
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/drei": "^9.112.0",
+    "three": "^0.168.0",
+    "lucide-react": "^0.447.0",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8",
+    "tailwindcss": "^3.4.13",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "eslint": "^9.11.1"
+  }
+}

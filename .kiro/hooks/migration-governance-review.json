@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Migration governance review",
+      "trigger": "PostFileSave",
+      "description": "After the agent saves workflow, approval, verification, rollback or report code, ask for a read-only governance review. Review only; never edits files.",
+      "matcher": "backend[\\\\/]app[\\\\/](services[\\\\/](workflow_engine|report_generator)\\.py|routers[\\\\/](workflow|reports)\\.py)$",
+      "action": {
+        "type": "agent",
+        "prompt": "[QuantumVault hook: migration-governance-review] Workflow or report code was just saved. Before finishing, check ONLY your change against powers/quantumvault-security-engineering/skills/migration-governance-review/SKILL.md: phase checks in the same transaction, approval bound and required before VERIFY, no reuse or duplicate execution, rollback snapshot and audit, report hash integrity, owner scoping. Do not edit files or run commands because of this hook. If already reviewed for this file in this turn, reply 'governance review: already done'. Report findings in one short block in your final answer."
+      }
+    }
+  ]
+}

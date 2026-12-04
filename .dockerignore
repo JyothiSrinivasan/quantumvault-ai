@@ -1,0 +1,71 @@
+# QuantumVault AI - Docker build context (Step 35A).
+# Allow-list: ignore everything, then include only what the image needs.
+# Later lines win, so the security exclusions at the end always apply.
+
+**
+
+# Frontend sources needed for `npm ci` + `vite build`
+!frontend/
+!frontend/**
+
+# Backend runtime code and dependency list only
+!backend/
+!backend/app/
+!backend/app/**
+!backend/scripts/
+!backend/scripts/**
+!backend/requirements-runtime.txt
+
+# ── Never in the image ──────────────────────────────────────────────────────
+# Dependencies and build output (rebuilt inside the image)
+**/node_modules
+frontend/dist
+frontend/.vite
+**/venv
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.pytest_cache
+**/.coverage
+**/htmlcov
+
+# Tests and development-only files
+frontend/tests
+backend/tests
+
+# Environment secrets (examples too: nothing reads them in the image)
+**/.env
+**/.env.*
+
+# Private keys, certificates and lab PKI generated on developer machines
+**/*.key
+**/*.pem
+**/*.crt
+**/*.csr
+**/*.srl
+**/*.p12
+**/*.pfx
+**/tls_lab
+**/pki_lab
+
+# Local databases
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite
+**/*.sqlite3
+**/*.db-journal
+**/*.sqlite-journal
+**/*.sqlite-wal
+**/*.sqlite-shm
+**/*.sqlite3-journal
+**/*.sqlite3-wal
+**/*.sqlite3-shm
+
+# Logs, editor and OS files
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+**/.vscode
+**/.idea

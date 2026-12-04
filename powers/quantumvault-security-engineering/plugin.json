@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quantumvault-security-engineering",
+  "version": "0.1.0",
+  "description": "QuantumVault Security Engineering Power: review procedures and checklists for post-quantum cryptography, hybrid TLS and PKI evidence, AI guardrails and agent tool permissions, human-controlled migration, guest isolation, security testing and zero-cost deployment readiness. Skills only; no MCP servers.",
+  "author": {
+    "name": "QuantumVault AI project owner"
+  },
+  "keywords": [
+    "post-quantum",
+    "pqc",
+    "ml-kem",
+    "x25519mlkem768",
+    "hybrid tls",
+    "pki",
+    "ml-dsa",
+    "guardrails",
+    "prompt injection",
+    "agent permissions",
+    "migration approval",
+    "rollback",
+    "guest isolation",
+    "csrf",
+    "security review",
+    "deployment readiness",
+    "quantumvault"
+  ]
+}

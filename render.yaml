@@ -1,0 +1,28 @@
+# QuantumVault AI - Render Blueprint (Step 35A). Free plan only; nothing paid.
+# Not applied yet: deployment needs the owner's explicit approval.
+services:
+  - type: web
+    name: quantumvault-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    # Deploy only when the owner triggers it.
+    autoDeploy: false
+    envVars:
+      - key: PUBLIC_MODE
+        value: "true"
+      - key: LLM_ENABLED
+        value: "false"
+      - key: DOCS_ENABLED
+        value: "false"
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      # Random secret created by Render; never stored in the repository.
+      - key: VISITOR_SECRET
+        generateValue: true
+      # Set in the Render dashboard to the service's exact https:// URL
+      # (for example https://quantumvault-ai.onrender.com), without a path.
+      - key: PUBLIC_ORIGIN
+        sync: false

@@ -1,0 +1,90 @@
+/* QuantumVault AI — Step 30B laboratory animations.
+   Scoped with the qvl- prefix; loaded only by the lazy lab pages. */
+
+.qvl-backdrop {
+  background:
+    radial-gradient(ellipse at 12% -10%, rgba(123, 47, 190, 0.22) 0%, transparent 45%),
+    radial-gradient(ellipse at 95% 10%, rgba(0, 212, 255, 0.12) 0%, transparent 40%),
+    #0A0E1A;
+}
+
+.qvl-grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 212, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.qvl-card {
+  background: linear-gradient(180deg, rgba(20, 24, 40, 0.92), rgba(14, 18, 32, 0.92));
+  border: 1px solid #1E2438;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(123, 47, 190, 0.05), 0 18px 40px -24px rgba(0, 0, 0, 0.8);
+}
+
+.qvl-glow-cyan { box-shadow: 0 0 22px -4px rgba(0, 212, 255, 0.45); }
+.qvl-glow-violet { box-shadow: 0 0 22px -4px rgba(155, 79, 222, 0.5); }
+.qvl-glow-red { box-shadow: 0 0 22px -4px rgba(248, 113, 113, 0.55); }
+
+@keyframes qvl-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+.qvl-pulse { animation: qvl-pulse 1.6s ease-in-out infinite; }
+
+@keyframes qvl-ring {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.qvl-ring { transform-box: fill-box; transform-origin: center; animation: qvl-ring 1.1s ease-out infinite; }
+
+@keyframes qvl-shatter {
+  0% { transform: scale(1); opacity: 1; }
+  60% { transform: scale(1.5); opacity: 0.6; }
+  100% { transform: scale(0.2); opacity: 0; }
+}
+.qvl-shatter { transform-box: fill-box; transform-origin: center; animation: qvl-shatter 0.7s ease-in forwards; }
+
+@keyframes qvl-dash { to { stroke-dashoffset: -40; } }
+.qvl-flow { stroke-dasharray: 6 8; animation: qvl-dash 1.2s linear infinite; }
+
+@keyframes qvl-flash {
+  0%, 100% { background-color: transparent; }
+  30% { background-color: rgba(248, 113, 113, 0.55); }
+}
+.qvl-flash { animation: qvl-flash 0.9s ease-out 2; }
+
+@keyframes qvl-reveal {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.qvl-reveal { animation: qvl-reveal 0.45s ease-out both; }
+
+@keyframes qvl-scan {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+.qvl-scan::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.18), transparent);
+  animation: qvl-scan 2.4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes qvl-stamp {
+  0% { transform: scale(1.6) rotate(-8deg); opacity: 0; }
+  100% { transform: scale(1) rotate(-4deg); opacity: 1; }
+}
+.qvl-stamp { animation: qvl-stamp 0.35s cubic-bezier(.2, 1.4, .5, 1) both; }
+
+.qvl-range { accent-color: #9B4FDE; }
+
+@media (prefers-reduced-motion: reduce) {
+  .qvl-pulse, .qvl-ring, .qvl-shatter, .qvl-flow, .qvl-flash,
+  .qvl-reveal, .qvl-stamp, .qvl-scan::after {
+    animation: none !important;
+  }
+  .qvl-shatter { opacity: 0.35; }
+}

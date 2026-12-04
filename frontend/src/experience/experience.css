@@ -1,0 +1,180 @@
+/* QuantumVault AI — Frankenstein experience (Steps 33A–33B). Prefix qvc3-.
+   Motion is slow (≥ 7 s cycles), never flashes, never zooms beyond a
+   constant 3 % overscan, and stops with reduced motion. */
+
+.qvc3-page { min-height: 100vh; background: #070a16; color: #e6ebf5; overflow-x: hidden; }
+.qvc3-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 20px; max-width: 1320px; margin: 0 auto; }
+.qvc3-brand { font-weight: 800; letter-spacing: 0.2px; }
+.qvc3-brand span { color: #c4b5fd; }
+.qvc3-top-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.qvc3-main { max-width: 1320px; margin: 0 auto; padding: 0 20px 48px; }
+.qvc3-footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #1d2742; font-size: 11.5px; color: #8e9ab4; text-align: center; }
+.qvc3-progress { height: 4px; border-radius: 4px; background: #1d2742; overflow: hidden; margin-bottom: 14px; }
+.qvc3-progress span { display: block; height: 100%; background: linear-gradient(90deg, #00D9FF, #A855F7, #EAB308); transition: width 1.2s ease; }
+
+.qvc3-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 9px; font-size: 12.5px; font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(9, 13, 27, 0.7); color: #e6ebf5; }
+.qvc3-btn:hover:not(:disabled) { border-color: var(--qvc3-a, #A855F7); }
+.qvc3-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.qvc3-btn.is-primary { background: linear-gradient(100deg, #7c3aed, #4f46e5 55%, #0891b2); border-color: transparent; }
+.qvc3-page :focus-visible { outline: 2px solid #67e8f9; outline-offset: 2px; }
+
+/* Stage: 16:9 cinematic frame with the accepted artwork. */
+.qvc3-shell { --qvc3-a: #00D9FF; --qvc3-b: #A855F7; }
+.qvc3-stage { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #050812; isolation: isolate; }
+.qvc3-art { position: absolute; inset: 0; transform: scale(1.03); animation: qvc3-in 1.6s ease-out both; }
+.qvc3-art.is-moving { animation: qvc3-in 1.6s ease-out both, qvc3-drift 48s ease-in-out 1.6s infinite alternate; }
+.qvc3-art-fallback { position: absolute; inset: 0; background: radial-gradient(ellipse at 60% 45%, color-mix(in srgb, var(--qvc3-a) 25%, transparent), transparent 65%), #070a16; }
+.qvc3-motion { position: absolute; inset: 0; mix-blend-mode: screen; opacity: 0.7; }
+.qvc3-motion .qvd-cardfx { opacity: 0.85; }
+.qvc3-glow { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(ellipse 30% 40% at 66% 46%, color-mix(in srgb, var(--qvc3-a) 18%, transparent), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 20% 80%, color-mix(in srgb, var(--qvc3-b) 12%, transparent), transparent 70%);
+  animation: qvc3-breathe 12s ease-in-out infinite; }
+.qvc3-motes { position: absolute; inset: -10% 0 0; pointer-events: none; opacity: 0.6; mix-blend-mode: screen;
+  background-image: radial-gradient(circle at 18% 82%, rgba(255, 255, 255, 0.7) 0 1px, transparent 2px),
+    radial-gradient(circle at 42% 70%, color-mix(in srgb, var(--qvc3-a) 80%, white) 0 1.2px, transparent 2.2px),
+    radial-gradient(circle at 63% 88%, rgba(255, 255, 255, 0.6) 0 1px, transparent 2px),
+    radial-gradient(circle at 81% 64%, color-mix(in srgb, var(--qvc3-b) 80%, white) 0 1.3px, transparent 2.3px);
+  animation: qvc3-rise 30s linear infinite; }
+.qvc3-title { position: absolute; left: 18px; bottom: 16px; z-index: 2; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.8); max-width: 60%; }
+.qvc3-title p { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--qvc3-a); }
+.qvc3-title h2 { font-size: clamp(20px, 3.4vw, 40px); font-weight: 800; line-height: 1.05; }
+.qvc3-title::before { content: ''; position: absolute; inset: -40px -60px -20px -30px; z-index: -1;
+  background: radial-gradient(ellipse at 30% 70%, rgba(4, 6, 14, 0.72), transparent 70%); }
+.qvc3-provenance { position: absolute; right: 12px; top: 12px; z-index: 2; font-size: 11px; padding: 3px 9px; border-radius: 999px;
+  background: rgba(9, 13, 27, 0.8); border: 1px dashed rgba(217, 70, 239, 0.6); color: #f5d0fe; }
+
+.qvc3-resume { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin-top: 10px; padding: 12px 16px; border-radius: 12px;
+  font-weight: 800; font-size: 15px; color: #fff; background: linear-gradient(100deg, #7c3aed, #0891b2); border: 1px solid rgba(255, 255, 255, 0.25); }
+
+.qvc3-captions { margin-top: 10px; padding: 10px 14px; border-radius: 12px; background: rgba(4, 6, 14, 0.85); border: 1px solid #1d2742; min-height: 64px; }
+.qvc3-caption-text { font-size: clamp(14px, 1.5vw, 17px); line-height: 1.55; }
+.qvc3-sound { margin-top: 4px; font-size: 12.5px; color: #a5b4fc; font-style: italic; }
+
+.qvc3-deck { margin-top: 10px; display: grid; gap: 10px; }
+.qvc3-row-split { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.qvc3-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.qvc3-chip { min-width: 30px; height: 30px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1px solid color-mix(in srgb, var(--qvc3-a) 50%, transparent); background: rgba(9, 13, 27, 0.7); color: #e6ebf5; }
+.qvc3-chip.is-current { background: color-mix(in srgb, var(--qvc3-a) 30%, #0b1020); border-color: var(--qvc3-a); }
+.qvc3-audio { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; padding: 5px 10px; border-radius: 999px; border: 1px solid #1d2742; }
+.qvc3-tone-ok { color: #86efac; border-color: rgba(34, 197, 94, 0.5); }
+.qvc3-tone-warn { color: #fcd34d; border-color: rgba(245, 158, 11, 0.55); }
+.qvc3-tone-neutral { color: #cbd5e1; }
+.qvc3-eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+.qvc3-eq i { width: 3px; height: 4px; border-radius: 1px; background: currentColor; opacity: 0.6; }
+.qvc3-eq.is-on i { animation: qvc3-eq 2.4s ease-in-out infinite; }
+.qvc3-eq.is-on i:nth-child(2) { animation-delay: -0.8s; }
+.qvc3-eq.is-on i:nth-child(3) { animation-delay: -1.6s; }
+.qvc3-volume input { width: 110px; accent-color: var(--qvc3-a); }
+.qvc3-gate { font-size: 12px; padding: 6px 10px; border-radius: 8px; border: 1px dashed #334155; color: #cbd5e1; }
+.qvc3-gate.is-satisfied { border-style: solid; border-color: rgba(34, 197, 94, 0.5); color: #bbf7d0; }
+.qvc3-gate.is-unavailable { border-color: rgba(245, 158, 11, 0.55); color: #fde68a; }
+.qvc3-scene-meta { font-size: 11.5px; color: #8e9ab4; }
+
+.qvc3-columns { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.qvc3-panel { border: 1px solid #1d2742; border-radius: 14px; padding: 14px 16px; background: rgba(12, 17, 34, 0.85); margin-bottom: 12px; }
+.qvc3-panel h2 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.qvc3-muted { font-size: 12px; color: #9aa6bf; margin: 6px 0; }
+.qvc3-evidence { display: grid; gap: 6px; margin: 8px 0 10px; }
+.qvc3-evidence li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: #cbd5e1; }
+.qvc3-cues { display: flex; flex-wrap: wrap; gap: 6px; }
+.qvc3-resume-offer { border-color: rgba(168, 85, 247, 0.5); }
+
+/* Step 33B — interactive chapter panels. */
+.qvc3-spin { animation: qvc3-spin 1.2s linear infinite; } /* activity spinner (not ambient motion) */
+.qvc3-error { font-size: 12.5px; color: #fecaca; border: 1px solid rgba(239, 68, 68, 0.55); border-radius: 8px; padding: 6px 10px; margin: 8px 0; }
+.qvc3-checks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+.qvc3-facts { display: grid; gap: 6px 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 8px 0; font-size: 12.5px; }
+.qvc3-explain { display: grid; gap: 4px; margin: 10px 0 2px; padding-left: 18px; list-style: disc; font-size: 12.5px; color: #cbd5e1; }
+.qvc3-params { display: grid; gap: 10px 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 12px 0; font-size: 12.5px; }
+.qvc3-params label { display: grid; gap: 4px; color: #cbd5e1; }
+.qvc3-params select { padding: 5px 8px; border-radius: 8px; background: #0b1020; color: #e6ebf5; border: 1px solid #1d2742; }
+.qvc3-params input[type='range'] { accent-color: var(--qvc3-a, #A855F7); }
+.qvc3-subpanel { margin-top: 12px; padding: 10px 12px; border-radius: 12px; border: 1px dashed #334155; background: rgba(7, 10, 22, 0.6); display: grid; gap: 8px; font-size: 12.5px; }
+.qvc3-agents { display: grid; gap: 12px; margin-top: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.qvc3-agent { --qvc3-agent: #A855F7; border: 1px solid color-mix(in srgb, var(--qvc3-agent) 45%, #1d2742); border-radius: 12px; padding: 10px 12px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--qvc3-agent) 10%, transparent), rgba(9, 13, 27, 0.85)); display: grid; gap: 6px; align-content: start; font-size: 12.5px; }
+.qvc3-agent.is-lattice { --qvc3-agent: #00D9FF; }
+.qvc3-agent.is-radar { --qvc3-agent: #D946EF; }
+.qvc3-agent.is-pulse { --qvc3-agent: #22C55E; }
+.qvc3-agent.is-pathways { --qvc3-agent: #F59E0B; }
+.qvc3-agent h3 { font-size: 13.5px; font-weight: 700; color: var(--qvc3-agent); }
+.qvc3-agent dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; }
+.qvc3-agent dt { font-size: 11px; color: #8e9ab4; }
+.qvc3-agent dd { overflow-wrap: anywhere; }
+.qvc3-agent summary { cursor: pointer; color: #c7d2fe; }
+.qvc3-agent details ul { display: grid; gap: 4px; margin-top: 6px; }
+.qvc3-mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11.5px; overflow-wrap: anywhere; }
+
+/* Step 33C — Chapters 4–6 stage overlays (conceptual motion driven by recorded state). */
+.qvc3-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.qvc3-overlay svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.qvc3-overlay-label { position: absolute; right: 12px; bottom: 12px; z-index: 2; font-size: 11px; padding: 3px 9px; border-radius: 999px;
+  background: rgba(9, 13, 27, 0.82); border: 1px solid rgba(255, 255, 255, 0.18); color: #e6ebf5; max-width: 46%; }
+.qvc3-strand { fill: none; stroke-width: 1.1; stroke-linecap: round; stroke-dasharray: 3 2.4; opacity: 0.85; animation: qvc3-flow 12s linear infinite; }
+.qvc3-strand.is-cyan { stroke: #00D9FF; filter: drop-shadow(0 0 1.6px #00D9FF); }
+.qvc3-strand.is-violet { stroke: #A855F7; filter: drop-shadow(0 0 1.6px #A855F7); animation-duration: 14s; }
+.qvc3-strand.is-joined { stroke: #c4b5fd; stroke-width: 1.6; stroke-dasharray: none; filter: drop-shadow(0 0 2px #22C55E); }
+.qvc3-strand.is-dim { opacity: 0.35; }
+.qvc3-barrier { stroke: #EF4444; stroke-width: 1.4; stroke-dasharray: 2 1.6; }
+.qvc3-core { fill: rgba(196, 181, 253, 0.35); stroke: #c4b5fd; stroke-width: 0.6; animation: qvc3-breathe 12s ease-in-out infinite; }
+.qvc3-core.is-green { fill: rgba(34, 197, 94, 0.35); stroke: #86efac; }
+.qvc3-ring { fill: none; stroke: #F59E0B; stroke-width: 0.9; stroke-dasharray: 2.5 2; transform-box: fill-box; transform-origin: center; animation: qvc3-turn 60s linear infinite; }
+.qvc3-ring.is-inner { stroke-dasharray: none; opacity: 0.55; animation-direction: reverse; animation-duration: 90s; }
+.qvc3-ring.is-gold { stroke: #EAB308; }
+.is-approved .qvc3-ring { stroke-dasharray: none; }
+.is-rejected .qvc3-ring { stroke: #EF4444; }
+.qvc3-mark { fill: none; stroke: #fcd34d; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.qvc3-mark.is-red { stroke: #fca5a5; }
+.qvc3-mark.is-green { stroke: #86efac; stroke-width: 1.4; }
+.qvc3-overlay.is-seal:not(.is-verified) .qvc3-core { fill: rgba(234, 179, 8, 0.18); stroke: #fde68a; }
+.qvc3-overlay:not(.is-live) * { animation-play-state: paused !important; }
+
+/* Step 33C — Chapters 4–6 panels. */
+.qvc3-components { display: grid; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.qvc3-components li { display: grid; gap: 2px; padding: 8px 10px; border-radius: 10px; border: 1px solid #1d2742; font-size: 12px; }
+.qvc3-components li span { color: #9aa6bf; }
+.qvc3-components .is-x25519 { border-color: rgba(0, 217, 255, 0.45); }
+.qvc3-components .is-mlkem { border-color: rgba(168, 85, 247, 0.5); }
+.qvc3-components .is-hybrid { border-color: rgba(196, 181, 253, 0.55); }
+.qvc3-components .is-cert { border-color: rgba(245, 158, 11, 0.5); }
+.qvc3-decision { border-color: rgba(245, 158, 11, 0.55); border-style: solid; }
+.qvc3-check { display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px; color: #e6ebf5; }
+.qvc3-reason { display: grid; gap: 4px; font-size: 12px; color: #cbd5e1; }
+.qvc3-reason textarea { min-height: 64px; padding: 6px 8px; border-radius: 8px; background: #0b1020; color: #e6ebf5; border: 1px solid #1d2742; }
+.qvc3-btn.is-amber { background: linear-gradient(100deg, #b45309, #d97706); border-color: transparent; }
+.qvc3-btn.is-danger { border-color: rgba(239, 68, 68, 0.6); color: #fecaca; }
+.qvc3-gate.is-amber { border-style: solid; border-color: rgba(245, 158, 11, 0.55); color: #fde68a; }
+.qvc3-gate.is-rejected { border-style: solid; border-color: rgba(239, 68, 68, 0.55); color: #fecaca; }
+.qvc3-supp { display: grid; gap: 6px; border: 1px dashed #334155; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; font-size: 12px; }
+.qvc3-supp legend { padding: 0 4px; color: #cbd5e1; }
+.qvc3-ch4 { border-color: rgba(245, 158, 11, 0.35); }
+.qvc3-ch5 { border-color: rgba(99, 102, 241, 0.4); }
+.qvc3-ch6 { border-color: rgba(234, 179, 8, 0.4); }
+.qvc3-finale { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #1d2742; }
+
+/* Paused story, offscreen stage or hidden tab: ambient layers hold still. */
+.qvc3-art:not(.is-moving) .qvc3-glow, .qvc3-art:not(.is-moving) .qvc3-motes { animation-play-state: paused; }
+
+/* Fullscreen: the stage grows, the deck (with audio controls) stays inside. */
+.qvx-stage.is-expanded .qvc3-stage { max-height: 72vh; margin: 0 auto; }
+
+@media (max-width: 640px) {
+  .qvc3-title { max-width: 80%; left: 12px; bottom: 10px; }
+  .qvc3-volume input { width: 90px; }
+}
+
+@keyframes qvc3-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qvc3-drift { from { transform: scale(1.03) translate(-0.6%, 0.3%); } to { transform: scale(1.03) translate(0.6%, -0.3%); } }
+@keyframes qvc3-breathe { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+@keyframes qvc3-rise { from { transform: translateY(0); } to { transform: translateY(-9%); } }
+@keyframes qvc3-eq { 0%, 100% { height: 4px; } 50% { height: 12px; } }
+@keyframes qvc3-spin { to { transform: rotate(360deg); } }
+@keyframes qvc3-flow { to { stroke-dashoffset: -54; } }
+@keyframes qvc3-turn { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .qvc3-page *, .qvc3-page *::before, .qvc3-page *::after { animation: none !important; transition: none !important; }
+  .qvc3-art { transform: none; }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "AI security review",
+      "trigger": "PostFileSave",
+      "description": "After the agent saves an agent, guardrail, tool-registry, orchestrator or adversarial-suite file, ask for a read-only AI security review. Review only; never edits files.",
+      "matcher": "backend[\\\\/]app[\\\\/](agents[\\\\/].*|security[\\\\/](guardrails|tool_registry)\\.py|services[\\\\/](agent_orchestrator|security_test_service|ollama_status)\\.py)$",
+      "action": {
+        "type": "agent",
+        "prompt": "[QuantumVault hook: ai-security-review] An agent or guardrail file was just saved. Before finishing, check ONLY your change against powers/quantumvault-security-engineering/skills/ai-guardrail-review/SKILL.md: pipeline order unchanged, deny-by-default tool permissions, untrusted data scanned, agents stay advisory (never approve/execute), honest execution modes. Do not edit files or run commands because of this hook. If already reviewed for this file in this turn, reply 'AI security review: already done'. Report findings in one short block in your final answer."
+      }
+    }
+  ]
+}

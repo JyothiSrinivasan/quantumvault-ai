@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Cryptographic safety review",
+      "trigger": "PostFileSave",
+      "description": "After the agent saves a cryptography, TLS/PKI, benchmark or HNDL engine file, ask for a read-only PQC review of that change. Review only; never edits files (prevents hook loops).",
+      "matcher": "(backend[\\\\/]app[\\\\/]services[\\\\/](crypto_engine|tls_engine|benchmark_engine|security_experiments|hndl_engine)\\.py|scripts[\\\\/].*(cert|pki|openssl).*)$",
+      "action": {
+        "type": "agent",
+        "prompt": "[QuantumVault hook: crypto-safety-review] A cryptography-related file was just saved. Before finishing this task, review ONLY the change you made to that file against the checklist in powers/quantumvault-security-engineering/skills/pqc-evidence-review/SKILL.md (secret boundary, exact sizes, negotiated vs configured evidence, loopback/allowlist, subprocess cleanup). Do not edit any file and do not run commands because of this hook. If you already performed this review for the same file in this turn, reply 'crypto review: already done' and continue. Report findings in one short block in your final answer."
+      }
+    }
+  ]
+}
