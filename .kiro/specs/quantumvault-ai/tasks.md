@@ -1605,6 +1605,18 @@ Homepage frozen (Step 32 accepted). Delivered in three groups; each is owner-ver
     - **Git:** the repository is initialised with no commits, no remotes and nothing staged, so there is no history to clean. 411 files would be added under the current `.gitignore`.
     - **Secrets:** no real credential or private key found in the candidate files. Personal paths and live-run outputs need owner decisions before staging (see the report).
     - **Terminal use:** read-only inventory and scan commands only, as authorised. Their output was written only to the separate video workspace.
+  - **Step 44 (public deployment acceptance and submission preparation).** _Status: deployed on Render; owner-observed acceptance; README updated, not yet committed._
+    - Live at https://quantumvault-ai.onrender.com/ from commit `ef06e41`. Repository: https://github.com/JyothiSrinivasan/quantumvault-ai.
+    - **Owner-observed in the browser** (not an independently executed test run):
+      - backend online, `/healthz` OK;
+      - all six chapters worked;
+      - hybrid X25519 + ML-KEM-768, AES-256-GCM authenticated decryption, and ciphertext tampering rejected;
+      - TLS 1.3 `X25519MLKEM768`, ML-DSA-65 authentication in the controlled TLS lab, certificate verified, HTTP 200;
+      - the four analysts completed deterministically;
+      - security suite 25/25 (15 blocked, 6 denied, 4 allowed);
+      - human-approved migration verified (9/9 criteria); workflow integrity 8/8;
+      - report SHA-256 verified, 21 audit references resolved and 0 unresolved; HTML preview OK.
+    - Application, UI, deployment configuration and security controls are frozen. No redeploy was triggered.
   - **Step 41A.1 (approved release corrections).** _Status: ignore-file and documentation changes only; no application, security or runtime change; nothing deleted, staged or committed; no tests re-run (documentation-only)._
     - **`.gitignore`:** added rules for SQLite journal/WAL/SHM, coverage output, editor settings, backups and temporary files. It also now excludes by exact path:
       - 18 backend and 2 frontend live-run outputs;

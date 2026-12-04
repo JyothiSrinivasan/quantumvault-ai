@@ -10,11 +10,56 @@
 
 *Kiroween 2026 · Frankenstein category*
 
-| 🌐 Live application | 🎬 Demo video (≈ 2 min 50 s) | 📚 Documentation |
-|---|---|---|
-| _Pending publication: the Render URL will be added after deployment_ | _Pending publication: the YouTube link will be added after upload_ | [Deployment guide](docs/deployment/render.md) · [Kiro usage evidence](docs/kiro/kiro-usage-evidence.md) · [Submission checklist](docs/SUBMISSION_CHECKLIST.md) |
+| 🌐 Live application | 🎬 Demo video (≈ 2 min 50 s) | 💻 Source code | 📚 Documentation |
+|---|---|---|---|
+| **[quantumvault-ai.onrender.com](https://quantumvault-ai.onrender.com/)** | _YouTube link to be added after upload_ | [github.com/JyothiSrinivasan/quantumvault-ai](https://github.com/JyothiSrinivasan/quantumvault-ai) | [Deployment guide](docs/deployment/render.md) · [Kiro usage evidence](docs/kiro/kiro-usage-evidence.md) · [Submission checklist](docs/SUBMISSION_CHECKLIST.md) |
 
 </div>
+
+---
+
+## For judges: try it in five minutes
+
+**Open https://quantumvault-ai.onrender.com/**. No registration, login or judge access code is needed. Each browser automatically gets its own private guest session.
+
+1. **First visit (cold start):** the app runs on Render's free tier, which sleeps after about 15 minutes without traffic. The first page load can take about a minute while the service wakes up. Afterwards it responds normally.
+2. **Cinematic experience:** click **Begin the experience** on the dashboard. Six narrated chapters lead you through:
+   - discovery (a real classical TLS handshake);
+   - a hypothetical *harvest now, decrypt later* simulation;
+   - the four analysts;
+   - your own approval or rejection of the migration;
+   - verification by a real hybrid TLS 1.3 handshake;
+   - the sealed evidence report.
+
+   The story never acts on its own. Migration needs your explicit approval.
+3. **Laboratories:** from the dashboard, open any of the ten labs, for example:
+   - the **Cryptography Lab**: AES-256-GCM, X25519, ML-KEM-768 and educational hybrid;
+   - the **TLS & PKI Lab**: controlled TLS 1.3 connections with `X25519MLKEM768`, and RSA, ECDSA or ML-DSA-65 certificates;
+   - **Benchmarks**;
+   - the **AI Security Monitor**: 25 controlled guardrail tests;
+   - **Reports**: SHA-256 integrity verification and HTML/JSON/PDF export.
+
+**What you are seeing on the public site:**
+- **Real versus conceptual:**
+  - Cryptographic operations and TLS handshakes are real.
+  - The TLS laboratory's handshakes are **controlled loopback experiments inside the container** with OpenSSL 3.5. They are separate from the site's own HTTPS connection, which Render's proxy terminates.
+  - Animations are labelled as conceptual illustrations of the recorded results.
+  - The HNDL scenario and Hollowmere Reserve are hypothetical simulations, not attacks.
+- **Hybrid key establishment versus authentication:** `X25519MLKEM768` protects how session keys are agreed. Certificate authentication stays classical (RSA/ECDSA) unless the ML-DSA-65 profile is selected in the lab.
+- **AI analysts:**
+  - The public deployment runs the four analysts with their **validated deterministic rules**, labelled as such. No live model runs in the cloud.
+  - Live LLM analysis (Ollama with `llama3:latest`) is available only when the project runs locally (§15).
+- **Temporary evidence:**
+  - Guest evidence is stored in temporary SQLite and is lost when the service restarts, redeploys or sleeps.
+  - Download reports if you want to keep them.
+  - Report integrity is a SHA-256 check, not a signature or tamper-proof storage.
+- **Owner-observed acceptance on the public deployment** (commit `ef06e41`, checked by the owner in the browser, not an automated test run):
+  - all six chapters worked;
+  - the cryptography, AES-GCM tamper-rejection, hybrid TLS 1.3 and ML-DSA-65 experiments succeeded;
+  - the four analysts completed deterministically;
+  - the security suite passed 25/25 (15 blocked, 6 denied, 4 allowed);
+  - the migration was approved and verified (9/9 criteria), with workflow integrity 8/8;
+  - the report's SHA-256 was verified with 21 audit references resolved and 0 unresolved.
 
 ---
 
